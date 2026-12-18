@@ -7,3 +7,14 @@
 .skip-link{position:fixed;left:12px;top:-100px;padding:12px 18px;z-index:99;background:var(--card,#fff);color:var(--text,#17212a);border:2px solid var(--accent,#85611e)}.skip-link:focus{top:12px}.lch .shot img{top:0;transform:translateY(-28%)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(max-width:800px){.header{height:auto;min-height:74px;flex-wrap:wrap;gap:10px;padding:14px 0}.header nav{flex-wrap:wrap}.hero{gap:24px}.body-grid{gap:22px}.capabilities,.results{grid-template-columns:1fr}.capability p,.skills table{font-size:12px;line-height:1.65}.caption,.hero-caption,.skills .note{font-size:11px}.section-title{flex-wrap:wrap}.concept-screen{grid-template-columns:74px 1fr}.concept-nav{padding:10px}.concept-main{padding:10px}.concept-cards{grid-template-columns:1fr}.concept-cards article:nth-child(n+2){display:none}.concept-head{flex-wrap:wrap;gap:6px}.footer{flex-wrap:wrap;gap:12px;font-size:10px}.summary-strip{grid-template-columns:1fr;gap:12px}.summary-strip div{border-right:0;padding:0}.lead{font-size:15px}.skills td:first-child{width:36%}h1,.botis h1,.tank h1{font-size:42px}.hero-actions{flex-wrap:wrap}}
+
+/* Gallery identity: deep field green, sunset orange and warm amber. */
+.tank{--accent:#f5ba61;--on-accent:#151a13;--muted:#bac3b3;--line:#475844;--panel:#1a281f;--card:#142019;--text:#f1e1b9;background:#101914;color:var(--text)}
+.tank .header{border-color:var(--line)}
+.tank h1 em{color:#f5a65e}
+.tank .logo-icon{background:var(--accent);color:var(--on-accent)}
+.tank .hero-art{background:#101914;border-color:#475844}
+.tank .hero-art .art-label{color:#ead2a2;background:#101914e6}
+.tank .button.secondary{color:var(--text);border-color:#8b8c6e}
+.tank .shot img{filter:none}
+.tank a:focus-visible{outline-color:var(--accent)}

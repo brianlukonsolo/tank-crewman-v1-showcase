@@ -1,0 +1,40 @@
+{
+  "displayname": "Tank Crewman V1",
+  "total_code_lines": 714927,
+  "languages": [
+    {
+      "language": "Lua",
+      "lines": 581990
+    },
+    {
+      "language": "Python",
+      "lines": 77807
+    },
+    {
+      "language": "C++",
+      "lines": 45467
+    },
+    {
+      "language": "GLSL",
+      "lines": 7441
+    },
+    {
+      "language": "HTML",
+      "lines": 1405
+    },
+    {
+      "language": "PowerShell",
+      "lines": 505
+    },
+    {
+      "language": "Batch",
+      "lines": 281
+    },
+    {
+      "language": "JavaScript",
+      "lines": 31
+    }
+  ],
+  "as_of": "2026-12-18",
+  "method_label": "First-party source + tests; scc 4.1.0; excludes blank/comment, vendor, generated, docs and data"
+}

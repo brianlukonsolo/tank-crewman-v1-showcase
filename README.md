@@ -12,6 +12,38 @@
 
 **[🌐 https://brianlukonsolo.github.io/tank-crewman-v1-showcase/](https://brianlukonsolo.github.io/tank-crewman-v1-showcase/)**
 
+<!-- project-demo:start -->
+## 🎬 30-second recorded demo
+
+
+<!-- source-stats:start -->
+📏 **714,927 source lines of code** · **Languages:** Lua, Python, C++, GLSL, HTML, PowerShell, Batch, JavaScript.
+
+<details>
+<summary>Exact source lines by language</summary>
+
+| Language | Source lines |
+| --- | ---: |
+| Lua | 581,990 |
+| Python | 77,807 |
+| C++ | 45,467 |
+| GLSL | 7,441 |
+| HTML | 1,405 |
+| PowerShell | 505 |
+| Batch | 281 |
+| JavaScript | 31 |
+| **Total** | **714,927** |
+
+</details>
+
+<sub>First-party source + tests; scc 4.1.0; excludes blank/comment, vendor, generated, docs and data Counted 18 Dec 2026.</sub>
+<!-- source-stats:end -->
+
+<p align="center"><img src="docs/site/demo.gif" width="840" alt="Tank Crewman V1 — 30-second recorded demonstration"></p>
+
+In-engine montage: contrasting biomes and weather, wide city views, night lighting, a retractable command deck and battle. Recorded from a local development build.
+<!-- project-demo:end -->
+
 ## 🪖 Command a battlefield with consequences.
 
 A combined-arms warfare simulator in development, exploring how doctrine, logistics, crew morale and a changing environment shape the battle. Command formations, sustain the force and respond as the battlefield changes.
@@ -24,11 +56,6 @@ A combined-arms warfare simulator in development, exploring how doctrine, logist
 - 🌦️ Explore destructible urban environments, day and night, and seasonal weather.
 - 🗺️ Explore skirmishes, map editing, modding and save/load battle checkpoints.
 
-## 🎞️ Showcase preview
-
-![Recorded scroll through the Tank Crewman V1 public showcase](docs/site/preview.gif)
-
-*A recording of the public showcase, not a running game or verified gameplay capture. Artwork and visual concepts are labelled within the showcase.*
 
 ## 🚧 Development scope
 
