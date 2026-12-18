@@ -1,0 +1,218 @@
+[
+  {
+    "file": "site/captures/britain-countryside-wide.png",
+    "country": "Britain",
+    "title": "Britain, in clear daylight",
+    "dimensions": {
+      "width": 2560,
+      "height": 1440
+    }
+  },
+  {
+    "file": "site/captures/menu-desert-clear.png",
+    "country": null,
+    "title": "The field console",
+    "dimensions": {
+      "width": 2560,
+      "height": 1440
+    }
+  },
+  {
+    "file": "site/captures/menu-jungle-drizzle.png",
+    "country": null,
+    "title": "A different command post",
+    "dimensions": {
+      "width": 2560,
+      "height": 1440
+    }
+  },
+  {
+    "file": "site/captures/war-room-world-globe.png",
+    "country": null,
+    "title": "Choose a theatre worldwide",
+    "dimensions": {
+      "width": 2560,
+      "height": 1440
+    }
+  },
+  {
+    "file": "site/captures/war-room-afghanistan-theatre.png",
+    "country": null,
+    "title": "From the world to a theatre",
+    "dimensions": {
+      "width": 2560,
+      "height": 1440
+    }
+  },
+  {
+    "file": "site/captures/britain-woodland-canopy.png",
+    "country": "Britain",
+    "title": "Within the canopy",
+    "dimensions": {
+      "width": 2560,
+      "height": 1440
+    }
+  },
+  {
+    "file": "site/captures/britain-village-and-woodland.png",
+    "country": "Britain",
+    "title": "A village at the woodland edge",
+    "dimensions": {
+      "width": 2560,
+      "height": 1440
+    }
+  },
+  {
+    "file": "site/captures/britain-city-and-trees.png",
+    "country": "Britain",
+    "title": "Where the town meets the trees",
+    "dimensions": {
+      "width": 2560,
+      "height": 1440
+    }
+  },
+  {
+    "file": "site/captures/afghanistan-countryside-wide.png",
+    "country": "Afghanistan",
+    "title": "Afghanistan, beyond the streets",
+    "dimensions": {
+      "width": 2560,
+      "height": 1440
+    }
+  },
+  {
+    "file": "site/captures/afghanistan-woodland-grove.png",
+    "country": "Afghanistan",
+    "title": "A green pocket in dry terrain",
+    "dimensions": {
+      "width": 2560,
+      "height": 1440
+    }
+  },
+  {
+    "file": "site/captures/afghanistan-town-and-fields.png",
+    "country": "Afghanistan",
+    "title": "A town within the landscape",
+    "dimensions": {
+      "width": 2560,
+      "height": 1440
+    }
+  },
+  {
+    "file": "site/captures/afghanistan-urban-detail.png",
+    "country": "Afghanistan",
+    "title": "Settlement-scale structure",
+    "dimensions": {
+      "width": 2560,
+      "height": 1440
+    }
+  },
+  {
+    "file": "site/captures/bolivia-countryside-wide.png",
+    "country": "Bolivia",
+    "title": "Bolivia, across the countryside",
+    "dimensions": {
+      "width": 2560,
+      "height": 1440
+    }
+  },
+  {
+    "file": "site/captures/bolivia-woodland-canopy.png",
+    "country": "Bolivia",
+    "title": "Canopy and cultivated land",
+    "dimensions": {
+      "width": 2560,
+      "height": 1440
+    }
+  },
+  {
+    "file": "site/captures/bolivia-settlement-edge.png",
+    "country": "Bolivia",
+    "title": "The settlement edge",
+    "dimensions": {
+      "width": 2560,
+      "height": 1440
+    }
+  },
+  {
+    "file": "site/captures/bolivia-town-and-fields.png",
+    "country": "Bolivia",
+    "title": "Town, fields and roads",
+    "dimensions": {
+      "width": 2560,
+      "height": 1440
+    }
+  },
+  {
+    "file": "site/captures/poland-countryside-wide.png",
+    "country": "Poland",
+    "title": "Poland, in the wider frame",
+    "dimensions": {
+      "width": 2560,
+      "height": 1440
+    }
+  },
+  {
+    "file": "site/captures/poland-woodland-canopy.png",
+    "country": "Poland",
+    "title": "A canopy in detail",
+    "dimensions": {
+      "width": 2560,
+      "height": 1440
+    }
+  },
+  {
+    "file": "site/captures/poland-settlement-edge.png",
+    "country": "Poland",
+    "title": "Buildings within the landscape",
+    "dimensions": {
+      "width": 2560,
+      "height": 1440
+    }
+  },
+  {
+    "file": "site/captures/poland-town-and-fields.png",
+    "country": "Poland",
+    "title": "A smaller settlement",
+    "dimensions": {
+      "width": 2560,
+      "height": 1440
+    }
+  },
+  {
+    "file": "site/captures/night-command-deck.png",
+    "country": "Britain",
+    "title": "Night on the command deck",
+    "dimensions": {
+      "width": 2560,
+      "height": 1440
+    }
+  },
+  {
+    "file": "site/captures/night-deck-retracted.png",
+    "country": "Britain",
+    "title": "Retract the command deck",
+    "dimensions": {
+      "width": 2560,
+      "height": 1440
+    }
+  },
+  {
+    "file": "site/captures/battle-urban-combined-arms.png",
+    "country": null,
+    "title": "Combined arms in motion",
+    "dimensions": {
+      "width": 2560,
+      "height": 1440
+    }
+  },
+  {
+    "file": "site/captures/battle-vehicle-and-aircraft-detail.png",
+    "country": null,
+    "title": "Vehicles and aircraft",
+    "dimensions": {
+      "width": 2560,
+      "height": 1440
+    }
+  }
+]
